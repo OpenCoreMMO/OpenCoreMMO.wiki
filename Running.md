@@ -1,0 +1,17 @@
+These are the steps to run the server.
+
+Clone the repository on command prompt or bash: `git clone https://github.com/caioavidal/OpenCoreMMO.git`
+Go to src folder and open NeoServer.sln file on Visual Studio.
+Set NeoServer.Server.Standalone as startup project
+Hit F5
+
+Installing the RavenDB
+
+You can download and install RavenDB from this link: https://ravendb.net/download
+or running the following docker command on windows: docker run --rm -d -p 8080:8080 -p 38888:38888 -v c:/RavenDb/Data:/opt/RavenDB/Server/RavenData --name RavenDb-WithData -e RAVEN_Setup_Mode=None -e RAVEN_License_Eula_Accepted=true -e RAVEN_Security_UnsecuredAccessAllowed=PrivateNetwork ravendb/ravendb
+
+After installed you need to recove the backup at folder "data"
+
+That is it! Just log in the server with your tibia client 8.6 with acc/pass: 1/1
+
+Enjoy ;)
