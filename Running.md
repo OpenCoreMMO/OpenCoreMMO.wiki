@@ -23,6 +23,6 @@ Just go to the url http://localhost:8080/studio/index.html#databases/tasks/impor
 Then go to http://localhost:8080/studio/index.html#databases/tasks/import/file?&database=neoserver and import the dump
 
 
-That is it! Just log in the server with your tibia client 8.6 with acc/pass: 1/1
+That is it! Just log in the server with your tibia client 8.6 with acc/pass: 1/1 and server: 127.0.0.1:7171
 
 **Enjoy ;)**
