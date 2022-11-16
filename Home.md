@@ -4,4 +4,7 @@
   OPENCOREMMO
 </h1>
 
-OpenCore is an [open-source](https://en.wikipedia.org/wiki/Open_source) solution, emulating a [Tibia](https://pt.wikipedia.org/wiki/Tibia) for version 8.6. It is written in the programming language [C#(chsarp)](https://learn.microsoft.com/pt-br/dotnet/csharp/)
+OpenCoreMMO is an [open-source](https://en.wikipedia.org/wiki/Open_source) solution, emulating a [Tibia](https://pt.wikipedia.org/wiki/Tibia) for version 8.6. It is written in the programming language [C#(sharp)](https://learn.microsoft.com/pt-br/dotnet/csharp/)
+
+OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac. 
+
