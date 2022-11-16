@@ -1,4 +1,6 @@
-The OpenCoreMMO is written in C# and is now using .NET 5.x
-
-It is working with RavenDB (possible migration to MongoDB), serilog (for console logs) and autofac for dependency injection.
-Unit tests are being written using XUnit
+* C#
+* .Net 6
+* Database support: InMemory, MySQL, SQL Server, and SQLite
+* Console Debug Logging
+* XUnit Testing
+* C4sharp code-based documentation
