@@ -8,3 +8,5 @@ OpenCoreMMO is an [open-source](https://en.wikipedia.org/wiki/Open_source) solut
 
 OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac. 
 
+# Getting Started
+
