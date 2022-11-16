@@ -10,3 +10,6 @@ OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac.
 
 # Getting Started
 
+* How Install.
+* Connecting your server with the client.
+
