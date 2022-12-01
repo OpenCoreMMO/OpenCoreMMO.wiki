@@ -110,4 +110,24 @@ For example:
 * Only put extension methods into core libraries that are available everywhere - extensions that are only available in some code will become a readability issue.
 * Be aware that using extension methods always obfuscates the code, so err on the side of not adding them.
 
+## ref and out
 
+* Use out for returns that are not also inputs.
+* Place out parameters after all other parameters in the method definition.
+* ref should be used rarely, when mutating an input is necessary.
+* Do not use ref as an optimisation for passing structs.
+* Do not use ref to pass a modifiable container into a method. ref is only required when the supplied container needs be replaced with an entirely different container instance.
+
+
+## LINQ
+
+* In general, prefer single line LINQ calls and imperative code, rather than long chains of LINQ. Mixing imperative code and heavily chained LINQ is often hard to read.
+* Prefer member extension methods over SQL-style LINQ keywords - e.g. prefer myList.Where(x) to myList where x.
+* Avoid Container.ForEach(...) for anything longer than a single statement.
+
+## Array vs List
+
+* In general, prefer List<> over arrays for public variables, properties, and return types (keeping in mind the guidance on IList / IEnumerable / IReadOnlyList above).
+* Prefer List<> when the size of the container can change.
+* Prefer arrays when the size of the container is fixed and known at construction time.
+* Prefer array for multidimensional arrays.
