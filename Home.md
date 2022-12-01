@@ -8,6 +8,13 @@ OpenCoreMMO is an [open-source](https://en.wikipedia.org/wiki/Open_source) solut
 
 OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac. 
 
+## Demo
+
+<p align="center">
+  <img width="700" align="center" src="https://github.com/caioavidal/OpenCoreMMO/blob/develop/opencoremmo.gif?raw=true" alt="demo"/>
+</p>
+
+
 # Getting Started
 
 * [How Install.](https://github.com/caioavidal/OpenCoreMMO/wiki/Installations)
