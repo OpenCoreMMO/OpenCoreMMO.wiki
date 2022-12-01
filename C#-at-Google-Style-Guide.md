@@ -35,3 +35,24 @@ Organization
 > > > *  Fields and properties.
 > > > * Constructors and finalizers.
 > > > *  Methods.
+
+> > * Within each group, elements should be in the following order:
+
+> > > * Public.
+> > > * Internal.
+> > > * Protected internal.
+> > > * Protected.
+> > > * Private.
+
+# C# coding guidelines
+
+## Constants
+
+* Variables and fields that can be made const should always be made const.
+* If const isn’t possible, readonly can be a suitable alternative.
+* Prefer named constants to magic numbers.
+
+## IEnumerable vs IList vs IReadOnlyList
+
+* For inputs use the most restrictive collection type possible, for example IReadOnlyCollection / IReadOnlyList / IEnumerable as inputs to methods when the inputs should be immutable.
+* For outputs, if passing ownership of the returned container to the owner, prefer IList over IEnumerable. If not transferring ownership, prefer the most restrictive option.
