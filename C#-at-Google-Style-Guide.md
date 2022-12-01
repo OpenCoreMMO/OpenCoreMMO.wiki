@@ -169,6 +169,21 @@ var x = new SomeClass {
 };
 ```
 
+* Object Initializer Syntax is fine for ‘plain old data’ types.
+* Avoid using this syntax for classes or structs with constructors.
+* If splitting across multiple lines, indent one block level.
 
 
+## Namespace naming
 
+* In general, namespaces should be no more than 2 levels deep.
+* Don’t force file/folder layout to match namespaces.
+* For shared library/module code, use namespaces. For leaf ‘application’ code, such as unity_app, namespaces are not necessary.
+* New top-level namespace names must be globally unique and recognizable.
+
+## Default values/null returns for structs
+
+* Prefer returning a ‘success’ boolean value and a struct out value.
+* Where performance isn’t a concern and the resulting code significantly more readable (e.g. chained null conditional operators vs deeply nested if statements) nullable structs are acceptable.
+* Notes:
+    * Nullable structs are convenient, but reinforce the general ‘null is failure’ pattern Google prefers to avoid. We will investigate a StatusOr equivalent in the future, if there is enough demand.
