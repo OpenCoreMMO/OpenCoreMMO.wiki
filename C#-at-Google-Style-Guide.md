@@ -187,3 +187,66 @@ var x = new SomeClass {
 * Where performance isn’t a concern and the resulting code significantly more readable (e.g. chained null conditional operators vs deeply nested if statements) nullable structs are acceptable.
 * Notes:
     * Nullable structs are convenient, but reinforce the general ‘null is failure’ pattern Google prefers to avoid. We will investigate a StatusOr equivalent in the future, if there is enough demand.
+
+## Removing from containers while iterating
+
+C# (like many other languages) does not provide an obvious mechanism for removing items from containers while iterating. There are a couple of options:
+
+* If all that is required is to remove items that satisfy some condition, someList.RemoveAll(somePredicate) is recommended.
+* If other work needs to be done in the iteration, RemoveAll may not be sufficient. A common alternative pattern is to create a new container outside of the loop, insert items to keep in the new container, and swap the original container with the new one at the end of iteration.
+
+
+## Calling delegates
+
+* When calling a delegate, use Invoke() and use the null conditional operator - e.g. SomeDelegate?.Invoke(). This clearly marks the call at the callsite as ‘a delegate that is being called’. The null check is concise and robust against threading race conditions.
+
+## The var keyword
+* Use of var is encouraged if it aids readability by avoiding type names that are noisy, obvious, or unimportant.
+* Encouraged:
+    * When the type is obvious - e.g. var apple = new Apple();, or var request = Factory.Create<HttpRequest>();
+    * For transient variables that are only passed directly to other methods - e.g. var item = GetItem(); ProcessItem(item);
+* Discouraged:
+   * When working with basic types - e.g. var success = true;
+   * When working with compiler-resolved built-in numeric types - e.g. var number = 12 * ReturnsFloat();
+   * When users would clearly benefit from knowing the type - e.g. var listOfItems = GetList();
+
+
+## Attributes
+
+* Attributes should appear on the line above the field, property, or method they are associated with, separated from the member by a newline.
+* Multiple attributes should be separated by newlines. This allows for easier adding and removing of attributes, and ensures each attribute is easy to search for.
+
+## Argument Naming
+
+Derived from the Google C++ style guide.
+
+When the meaning of a function argument is nonobvious, consider one of the following remedies:
+
+
+* If the argument is a literal constant, and the same constant is used in multiple function calls in a way that tacitly assumes they’re the same, use a named constant to make that constraint explicit, and to guarantee that it holds.
+* Consider changing the function signature to replace a bool argument with an enum argument. This will make the argument values self-describing.
+* Replace large or complex nested expressions with named variables.
+* Consider using [Named Arguments](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments) to clarify argument meanings at the call site.
+* For functions that have several configuration options, consider defining a single class or struct to hold all the options and pass an instance of that. This approach has several advantages. Options are referenced by name at the call site, which clarifies their meaning. It also reduces function argument count, which makes function calls easier to read and write. As an added benefit, call sites don’t need to be changed when another option is added.
+
+
+Consider the following example:
+
+
+```csharp
+// Bad - what are these arguments?
+DecimalNumber product = CalculateProduct(values, 7, false, null);
+```
+versus:
+
+```csharp
+// Good
+ProductOptions options = new ProductOptions();
+options.PrecisionDecimals = 7;
+options.UseCache = CacheUsage.DontUseCache;
+DecimalNumber product = CalculateProduct(values, options, completionDelegate: null);
+```
+
+
+
+
