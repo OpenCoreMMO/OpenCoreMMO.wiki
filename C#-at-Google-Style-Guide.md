@@ -72,10 +72,19 @@ Organization
 * For single line read-only properties, prefer expression body properties (=>) when possible.
 * For everything else, use the older { get; set; } syntax.
 
-# Expression body syntax
+## Expression body syntax
 
 For example:
 ```csharp
  int SomeProperty => _someProperty
 ```
+* Judiciously use expression body syntax in lambdas and properties.
+* Don’t use on method definitions. This will be reviewed when C# 7 is live, which uses this syntax heavily.
+* As with methods and other scoped blocks of code, align the closing with the first character of the line that includes the opening brace. See sample code for examples.
 
+## Structs and classes:
+
+* Structs are very different from classes:
+
+    * Structs are always passed and returned by value.
+    * Assigning a value to a member of a returned struct doesn’t modify the original - e.g. transform.position.x = 10 doesn’t set the transform’s position.x to 10; position here is a property that returns a Vector3 by value, so this just sets the x parameter of a copy of the original.
