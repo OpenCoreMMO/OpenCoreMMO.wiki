@@ -28,4 +28,10 @@ Organization
 > > * Modifiers occur in the following order: public protected internal private new abstract virtual override sealed static readonly extern unsafe volatile async.
 > > * Namespace using declarations go at the top, before any namespaces. using import order is alphabetical, apart from System imports which always go first.
 
-Class member ordering
+> > * Class member ordering:
+
+> > > * Nested classes, enums, delegates and events.
+> > > * Static, const and readonly fields.
+> > > *  Fields and properties.
+> > > * Constructors and finalizers.
+> > > *  Methods.
