@@ -88,3 +88,6 @@ For example:
 
     * Structs are always passed and returned by value.
     * Assigning a value to a member of a returned struct doesn’t modify the original - e.g. transform.position.x = 10 doesn’t set the transform’s position.x to 10; position here is a property that returns a Vector3 by value, so this just sets the x parameter of a copy of the original.
+    *  Almost always use a class.
+    * Consider struct when the type can be treated like other value types - for example, if instances of the type are small and commonly short-lived or are commonly embedded in other objects. Good examples include Vector3, Quaternion and Bounds.
+    * Note that this guidance may vary from team to team where, for example, performance issues might force the use of structs.
