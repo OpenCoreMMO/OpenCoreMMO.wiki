@@ -104,9 +104,10 @@ For example:
 
 * Only use an extension method when the source of the original class is not available, or else when changing the source is not feasible.
 * Only use an extension method if the functionality being added is a ‘core’ general feature that would be appropriate to add to the source of the original class.
-      * Note - if we have the source to the class being extended, and the maintainer of the original class does not want to add the function, prefer not using an extension method.
+
+    * Note - if we have the source to the class being extended, and the maintainer of the original class does not want to add the function, prefer not using an extension method.
+
 * Only put extension methods into core libraries that are available everywhere - extensions that are only available in some code will become a readability issue.
 * Be aware that using extension methods always obfuscates the code, so err on the side of not adding them.
-
 
 
