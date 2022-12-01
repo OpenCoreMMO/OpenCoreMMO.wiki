@@ -135,3 +135,40 @@ For example:
    * array and List<> both represent linear, contiguous containers.
    * Similar to C++ arrays vs std::vector, arrays are of fixed capacity, whereas List<> can be added to.
    * In some cases arrays are more performant, but in general List<> is more flexible.
+
+## Folders and file locations
+
+* Be consistent with the project.
+* Prefer a flat structure where possible.
+
+## Use of tuple as a return type
+
+* In general, prefer a named class type over Tuple<>, particularly when returning complex types.
+
+## String interpolation vs String.Format() vs String.Concat vs operator+
+
+* In general, use whatever is easiest to read, particularly for logging and assert messages.
+* Be aware that chained operator+ concatenations will be slower and cause significant memory churn.
+* If performance is a concern, StringBuilder will be faster for multiple string concatenations.
+
+
+## **using**
+
+* Generally, don’t alias long typenames with using. Often this is a sign that a Tuple<> needs to be turned into a class.
+* e.g. _**using RecordList = List<Tuple<int, float>>**_ should probably be a named class instead.
+Be aware that using statements are only file scoped and so of limited use. Type aliases will not be available for external users.
+
+
+## Object Initializer syntax
+
+For example:
+```csharp 
+var x = new SomeClass {
+  Property1 = value1,
+  Property2 = value2,
+};
+```
+
+
+
+
