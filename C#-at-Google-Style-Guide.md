@@ -131,3 +131,7 @@ For example:
 * Prefer List<> when the size of the container can change.
 * Prefer arrays when the size of the container is fixed and known at construction time.
 * Prefer array for multidimensional arrays.
+* Note:
+   * array and List<> both represent linear, contiguous containers.
+   * Similar to C++ arrays vs std::vector, arrays are of fixed capacity, whereas List<> can be added to.
+   * In some cases arrays are more performant, but in general List<> is more flexible.
