@@ -66,3 +66,16 @@ Organization
     * Generator code that is directly turned into a container via ToList() will be less performant than filling in a container directly.
     * Generator code that is called multiple times will be considerably slower than iterating over a container multiple times.
 
+
+## Property styles
+
+* For single line read-only properties, prefer expression body properties (=>) when possible.
+* For everything else, use the older { get; set; } syntax.
+
+# Expression body syntax
+
+For example:
+```csharp
+ int SomeProperty => _someProperty
+```
+
