@@ -24,3 +24,9 @@ OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac.
 * [Technologies](https://github.com/caioavidal/OpenCoreMMO/wiki/Technologies)
 * [Features](https://github.com/caioavidal/OpenCoreMMO/wiki/Features)
 * [GIT](https://github.com/caioavidal/OpenCoreMMO/wiki/Conventional-Commits)
+
+
+# Groups and WorkSpace
+[Discord]()
+[Trello]()
+
