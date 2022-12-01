@@ -11,7 +11,7 @@ OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac.
 # Getting Started
 
 * [How Install.](https://github.com/caioavidal/OpenCoreMMO/wiki/Installations)
-* Connecting your server with the client.
+* [Connecting your server with the client.](https://github.com/caioavidal/OpenCoreMMO/wiki/Connection-The-Client)
 
 # Configure your server
 * Map
