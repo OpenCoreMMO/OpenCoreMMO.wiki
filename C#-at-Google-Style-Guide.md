@@ -91,3 +91,22 @@ For example:
     *  Almost always use a class.
     * Consider struct when the type can be treated like other value types - for example, if instances of the type are small and commonly short-lived or are commonly embedded in other objects. Good examples include Vector3, Quaternion and Bounds.
     * Note that this guidance may vary from team to team where, for example, performance issues might force the use of structs.
+
+## Lambdas vs named methods
+
+* If a lambda is non-trivial (e.g. more than a couple of statements, excluding declarations), or is reused in multiple places, it should probably be a named method.
+
+## Field initializers
+
+* Field initializers are generally encouraged.
+
+## Extension methods
+
+* Only use an extension method when the source of the original class is not available, or else when changing the source is not feasible.
+* Only use an extension method if the functionality being added is a ‘core’ general feature that would be appropriate to add to the source of the original class.
+      * Note - if we have the source to the class being extended, and the maintainer of the original class does not want to add the function, prefer not using an extension method.
+* Only put extension methods into core libraries that are available everywhere - extensions that are only available in some code will become a readability issue.
+* Be aware that using extension methods always obfuscates the code, so err on the side of not adding them.
+
+
+
