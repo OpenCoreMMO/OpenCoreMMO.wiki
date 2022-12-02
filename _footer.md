@@ -1,1 +1,0 @@
-Tibia Project write C++: https://github.com/moviebr/baiakthunder
