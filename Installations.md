@@ -4,5 +4,4 @@
 3. Clone the project `git clone https://github.com/caioavidal/OpenCoreMMO.git`
 
 # Running
-1. Enter directory src
-2. Execute `dotnet run -p "NeoServer.Server.Standalone"`
+1. Run `dotnet run -p "src/NeoServer.Server.Standalone"`
