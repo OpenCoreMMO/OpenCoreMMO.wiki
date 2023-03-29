@@ -35,5 +35,5 @@ OpenCoreMMO is cross-platform and runs on Linux, Windows, and Mac.
 
 # Groups and WorkSpace
 * [Discord](https://discord.gg/Kazq9z2)
-* [Trello](https://trello.com/b/JnOJ9yn5/opencoremmo)
+* [Board](https://github.com/users/caioavidal/projects/1)
 
