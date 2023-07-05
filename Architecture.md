@@ -1,6 +1,3 @@
-The OpenCoreMMO has a very-grained architecture with layers for server infrastructure and game logic.
-
-The solution for contributing to the design is written with the framework c4sharp.
-
-
-![](https://github.com/caioavidal/OpenCoreMMO/blob/develop/src/NeoServer.Architecture/c4/container-diagram-for-opencoremmo-c4container.png)
+OpenCoreMMO boasts a meticulously designed architecture that features highly granular layers for both server infrastructure and game logic. This carefully crafted structure allows for seamless scalability and efficient management of the server. 
+The server infrastructure layer ensures smooth operation and handles essential functions such as network communication, database management, and resource allocation. 
+On top of that, the game logic layer facilitates the implementation of intricate gameplay mechanics, quests, character interactions, and more. This robust architecture enables developers to extend and customize the game with ease, providing a solid foundation for building captivating MMORPG experiences.
